@@ -1,0 +1,53 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\exam\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{45644BBC-E031-4EFD-8FE6-13179950F5F7}|exam\\exam.csproj|e:\\exam\\exam\\views\\createoreditview.axaml||{6D5344A2-2FCD-49DE-A09D-6A14FD1B1224}",
+      "RelativeMoniker": "D:0:0:{45644BBC-E031-4EFD-8FE6-13179950F5F7}|exam\\exam.csproj|solutionrelative:exam\\views\\createoreditview.axaml||{6D5344A2-2FCD-49DE-A09D-6A14FD1B1224}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{45644BBC-E031-4EFD-8FE6-13179950F5F7}|exam\\exam.csproj|e:\\exam\\exam\\viewmodels\\createoreditviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{45644BBC-E031-4EFD-8FE6-13179950F5F7}|exam\\exam.csproj|solutionrelative:exam\\viewmodels\\createoreditviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "CreateOrEditView.axaml",
+              "DocumentMoniker": "E:\\exam\\exam\\Views\\CreateOrEditView.axaml",
+              "RelativeDocumentMoniker": "exam\\Views\\CreateOrEditView.axaml",
+              "ToolTip": "E:\\exam\\exam\\Views\\CreateOrEditView.axaml",
+              "RelativeToolTip": "exam\\Views\\CreateOrEditView.axaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-04-20T03:31:49.599Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "CreateOrEditViewModel.cs",
+              "DocumentMoniker": "E:\\exam\\exam\\ViewModels\\CreateOrEditViewModel.cs",
+              "RelativeDocumentMoniker": "exam\\ViewModels\\CreateOrEditViewModel.cs",
+              "ToolTip": "E:\\exam\\exam\\ViewModels\\CreateOrEditViewModel.cs",
+              "RelativeToolTip": "exam\\ViewModels\\CreateOrEditViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAHMAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-20T03:31:08.225Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

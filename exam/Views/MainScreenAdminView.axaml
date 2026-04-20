@@ -1,0 +1,95 @@
+﻿<UserControl xmlns="https://github.com/avaloniaui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+             xmlns:local="using:exam.Views"
+             xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+             mc:Ignorable="d" d:DesignWidth="800" d:DesignHeight="450"
+             xmlns:vm="using:exam.ViewModels"
+             x:DataType="vm:MainScreenAdminViewModel"
+             x:Class="exam.Views.MainScreenAdminView"
+			 x:Name="items">
+
+    <DockPanel>
+		<StackPanel DockPanel.Dock="Top" Margin="15">
+			
+			<!-- Поиск и сортировка в одной строке -->
+			<StackPanel Orientation="Horizontal" Spacing="10">
+				<TextBox Watermark="search..."
+						 Width="300"
+						 Text="{Binding Search}"/>
+				
+				<ComboBox ItemsSource="{Binding SelectedSorts}"
+						  SelectedItem="{Binding SelectedSort}"
+						  Width="150"
+						  VerticalAlignment="Center"/>
+				
+				<Button Content="add"
+						Command ="{Binding toCreateCommand}"
+						HorizontalAlignment="Right"/>
+				
+				<Button Content="logout"
+						Command ="{Binding toAuthCommand}"
+						HorizontalAlignment="Right"/>
+			</StackPanel>
+		</StackPanel>
+
+		<ScrollViewer>
+			<StackPanel>
+				<ItemsControl ItemsSource="{Binding Books}">
+					<ItemsControl.ItemTemplate>
+						<DataTemplate>
+							<Border BorderBrush="Black"
+									BorderThickness="1"
+									Margin="15"
+									Padding="15">
+							
+								<Grid ColumnDefinitions="Auto, *">
+									
+									<Image Grid.Column="0"
+										   Source="avares://exam/Assets/default.png"
+										   Width="120"
+										   Height="160"
+										   Stretch="Uniform"
+										   Margin="0,0,15,0"/>
+									
+									<StackPanel Grid.Column="1">
+										<StackPanel Orientation="Horizontal">
+											<TextBlock Text="{Binding Title, StringFormat=Title: {0} }"/>
+											<TextBlock Text="{Binding IdGenreNavigation.Title, StringFormat= | Genre: {0}}"/>
+										</StackPanel>
+
+										<StackPanel Orientation="Horizontal">
+											<TextBlock Text="{Binding Description, StringFormat=Description: {0}}"/>
+										</StackPanel>
+																				
+										<StackPanel Orientation="Horizontal">
+											<TextBlock Text="{Binding Author, StringFormat=Author: {0}}"/>
+										</StackPanel>
+
+										<StackPanel Orientation="Horizontal">
+											<TextBlock Text="{Binding CountShop, StringFormat=Count shop: {0}}"/>
+										</StackPanel>
+
+										<StackPanel Orientation="Horizontal">
+											<TextBlock Text="{Binding CountStock, StringFormat=Count stock: {0}}"/>
+										</StackPanel>
+
+										<StackPanel Orientation="Horizontal">
+											<TextBlock Text="{Binding Price, StringFormat=Price: {0}}"/>
+										</StackPanel>
+
+										<StackPanel Orientation="Horizontal">
+											<Button Content="edit"
+													Command="{Binding #items.DataContext.toEditCommand}"
+													CommandParameter="{Binding Id}"/>	
+										</StackPanel>
+									</StackPanel>
+								</Grid>
+							</Border>
+						</DataTemplate>
+					</ItemsControl.ItemTemplate>
+				</ItemsControl>
+			</StackPanel>
+		</ScrollViewer>
+	</DockPanel>
+</UserControl>
